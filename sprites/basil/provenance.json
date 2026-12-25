@@ -1,0 +1,63 @@
+{
+  "states": {
+    "generatedAt": "2026-11-23T16:31:55.608Z",
+    "sheetSha256": "10e71798e94e7748d3dbca50b6aa683655520eb292f0d8a93cc040735f023b5c",
+    "request": {
+      "endpoint": "https://openrouter.ai/api/v1/images",
+      "body": {
+        "model": "openai/gpt-5.4-image-2",
+        "prompt": "Draw one character in 3 columns x 2 rows, six drawings in reading order (left to right, top to bottom), one per state.\n\nCharacter: a pot of kitchen-window basil\nStyle: 16-bit SNES-era pixel sprite, limited palette, crisp pixels\n\nCell 1, idle: at rest: calm and quiet, nothing is happening, low energy\nCell 2, working: busy and absorbed in a task: focused, active energy\nCell 3, needs-input: waiting on YOU: turned toward the viewer, expectant, plainly asking for your attention; unmistakably different from idle\nCell 4, needs-approval: asking your permission: offering something for you to accept or decline, hopeful and more insistent than needs-input\nCell 5, error: something has gone wrong: startled, alarmed, off-balance\nCell 6, done: finished and pleased: satisfied, a small celebration, the task complete\n\nEach of the six states must read clearly differently from the other five at a glance, even when shown small, about 144 pixels per cell. Do not invent body parts it would not naturally have.\nShow each state mainly through the subject's face and expression, with at most one small sign for needs-input and needs-approval.\n\nSpecialization:\nThis character is a real potted plant with no face. Draw no eyes, mouth or face in any cell; this overrides the line above about showing states through a face. Keep the same plant and the same pot in all six cells.\n\nShow each state through the plant itself: the posture of its stems, the angle and colour of its leaves, its soil and the light on it.\n- idle: upright and still, leaves relaxed, soft even light.\n- working: leaves tilted up toward a warm beam of light, a new leaf unfurling, a few small glints along the leaves.\n- needs-input: the whole plant leaning toward the viewer, one leaf held out toward the viewer; at most one small droplet sign above it.\n- needs-approval: a single bud or flower held out toward the viewer on one extended stem, offered; at most one small sign.\n- error: wilted and drooping, a yellowed leaf falling, dry cracked soil, the pot tipped slightly.\n- done: perked up and lush, a fresh bloom or new leaf fully open, a gentle glow.\n\nNo books, pencils, gifts, confetti or other held props.\n\n\nUse a flat pure-magenta background (#FF00FF), no shadows cast on the background.\nEvery drawing sits wholly inside its own cell. Leave an empty gutter at least 40 pixels wide between neighbouring cells; nothing crosses a gutter.",
+        "n": 1,
+        "quality": "medium",
+        "aspect_ratio": "3:2",
+        "provider": {
+          "only": [
+            "openai"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "images": {
+      "idle.png": "5c4a27f985ba691d7f1c1216f00e64f8f9adf83ffe07b9d254a8044bc5bbe3e4",
+      "working.png": "747a11910b0b1360b5993f63566ae39b643a7a6d610028bd2aa170ae976eeec9",
+      "needs-input.png": "b29eacb437fe5b666a0681b7624763e955c65d32fca148db5130fccecddb2327",
+      "needs-approval.png": "d5b95c341d93715fc4a74a1544a344cf0da3fab30c7ef48dde473b8efbb3f3f3",
+      "error.png": "369e85548d9f6ea5b35fcdd41a9219a3f9030fa942d03ffd76af361e636518b3",
+      "done.png": "9dc4408b397d25fb98c12568b5537e9a81b8e98952c17ce65d1eaca7d4f2d891"
+    }
+  },
+  "closeUps": {
+    "generatedAt": "2026-12-18T11:31:20.691Z",
+    "sheetSha256": "a1cb4d7c995ce720b90fb2c267c1025032eb3ef01ae49e816d797d7f260394fa",
+    "request": {
+      "endpoint": "https://openrouter.ai/api/v1/images",
+      "body": {
+        "model": "openai/gpt-5.4-image-2",
+        "prompt": "Draw six close-up portraits of one character in 3 columns x 2 rows, in reading order (left to right, top to bottom), one per state.\nThe first reference image is this character's accepted six-state sheet in the same layout, one full figure per cell. Use it only to know the character and what each state looks like; each close-up shows the same state as the reference's cell in the same position. Do not copy or redraw the reference's full figures: every cell here is a new drawing, framed much closer than the reference.\n\nCharacter: a pot of kitchen-window basil\nStyle: the drawing style of the reference sheet, matched exactly\n\nCell 1, idle: at rest: calm and quiet, nothing is happening, low energy\nCell 2, working: busy and absorbed in a task: focused, active energy\nCell 3, needs-input: waiting on YOU: turned toward the viewer, expectant, plainly asking for your attention; unmistakably different from idle\nCell 4, needs-approval: asking your permission: offering something for you to accept or decline, hopeful and more insistent than needs-input\nCell 5, error: something has gone wrong: startled, alarmed, off-balance\nCell 6, done: finished and pleased: satisfied, a small celebration, the task complete\n\nA close-up is a portrait bust: only the head and shoulders, drawn about three times larger than in the reference so that the face fills most of the cell, with the rest of the body out of frame. For a subject with no head, move in on the part that makes it recognisable until that part alone fills most of the cell, with the rest out of frame.\nIt is the same character as in the reference: the same markings, palette and drawing style, with the finer detail a close view has room for.\nUse the same camera distance and crop in all six cells.\nEach of the six close-ups must read clearly differently from the other five at a glance, by the face and expression. Do not invent body parts it would not naturally have.\n\nSpecialization:\nThis character is a real potted houseplant with no face. Draw no eyes, mouth or face in any cell; this overrides the line above about telling the close-ups apart by the face and expression. It is the same plant in all six cells.\n\nFrame every cell the same way: a close view of the crown of the plant, its leaves drawn large with their veins, edges and markings clearly visible, filling most of the cell. Only the rim of the pot and the soil show, along the bottom of the drawing; the body of the pot is out of frame.\n\nShow each state through the leaves, the stems, the soil and the light, keeping what marks that state in the reference's cell:\n- idle: leaves upright and still, relaxed, soft even light.\n- working: leaves tilted up toward a warm beam of light, a new leaf unfurling, a few small glints.\n- needs-input: leaves leaning out toward the viewer, one leaf reaching forward; at most one small droplet sign above.\n- needs-approval: the single bud or flower of the reference's cell, held out toward the viewer on one stem, offered; at most one small heart or sparkle sign.\n- error: leaves wilted, yellow-brown and drooping, the soil dry and cracked.\n- done: lush and perked up, a fresh leaf or bloom fully open, a gentle glow.\n\nNo books, pencils, gifts, confetti or other held props.\n\nThe background and the gutters between cells are the same flat magenta: never white gutters, frames or grid lines. Leave a narrow band of background between every drawing and the outer edge of the image.\n\n\nUse a flat pure-magenta background (#FF00FF), no shadows cast on the background.\nEvery drawing sits wholly inside its own cell. Leave an empty gutter at least 40 pixels wide between neighbouring cells; nothing crosses a gutter.",
+        "n": 1,
+        "quality": "medium",
+        "aspect_ratio": "3:2",
+        "provider": {
+          "only": [
+            "openai"
+          ],
+          "allow_fallbacks": false
+        },
+        "input_references": [
+          {
+            "blob": "d6626ff2f5d0b99b795648023789de6801fdd7aaca7649b64fa3b76d39415417"
+          }
+        ]
+      }
+    },
+    "images": {
+      "profile/idle.png": "313a4a7740a1b0b611dfc68ee56495faf540877c3f66c277c713df7f5a26cda9",
+      "profile/working.png": "be50b857c803b312bd04b182c71659f3d7ba7a290995f415aa92b4af865cce0e",
+      "profile/needs-input.png": "d93f87241e1d8c2b8b5da45cd280360902e18917b49af70eedd082aa8949fe04",
+      "profile/needs-approval.png": "d9e0161cab34f11fcca1e5e8e9ab393e39d5cef96cdebcf015c9d40b796089de",
+      "profile/error.png": "11535164afe170bb78c948e0ed0c1d87ced9c8d06579f8d69d32456005ceb8f1",
+      "profile/done.png": "1c940d7b16ff3ec826943c65d99c1e26c87a9f66d4cd3e984b4da57f93609a66"
+    }
+  }
+}

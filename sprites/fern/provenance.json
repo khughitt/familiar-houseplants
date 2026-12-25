@@ -1,0 +1,63 @@
+{
+  "states": {
+    "generatedAt": "2026-11-23T16:31:56.291Z",
+    "sheetSha256": "558b8a750c20ebddcc21e6231a95b0688ff9965da239b92691b1241867e0330b",
+    "request": {
+      "endpoint": "https://openrouter.ai/api/v1/images",
+      "body": {
+        "model": "openai/gpt-5.4-image-2",
+        "prompt": "Draw one character in 3 columns x 2 rows, six drawings in reading order (left to right, top to bottom), one per state.\n\nCharacter: a frothy boston fern bursting out of its pot\nStyle: 16-bit SNES-era pixel sprite, limited palette, crisp pixels\n\nCell 1, idle: at rest: calm and quiet, nothing is happening, low energy\nCell 2, working: busy and absorbed in a task: focused, active energy\nCell 3, needs-input: waiting on YOU: turned toward the viewer, expectant, plainly asking for your attention; unmistakably different from idle\nCell 4, needs-approval: asking your permission: offering something for you to accept or decline, hopeful and more insistent than needs-input\nCell 5, error: something has gone wrong: startled, alarmed, off-balance\nCell 6, done: finished and pleased: satisfied, a small celebration, the task complete\n\nEach of the six states must read clearly differently from the other five at a glance, even when shown small, about 144 pixels per cell. Do not invent body parts it would not naturally have.\nShow each state mainly through the subject's face and expression, with at most one small sign for needs-input and needs-approval.\n\nSpecialization:\nThis character is a real potted plant with no face. Draw no eyes, mouth or face in any cell; this overrides the line above about showing states through a face. Keep the same plant and the same pot in all six cells.\n\nShow each state through the plant itself: the posture of its stems, the angle and colour of its leaves, its soil and the light on it.\n- idle: upright and still, leaves relaxed, soft even light.\n- working: leaves tilted up toward a warm beam of light, a new leaf unfurling, a few small glints along the leaves.\n- needs-input: the whole plant leaning toward the viewer, one leaf held out toward the viewer; at most one small droplet sign above it.\n- needs-approval: a single bud or flower held out toward the viewer on one extended stem, offered; at most one small sign.\n- error: wilted and drooping, a yellowed leaf falling, dry cracked soil, the pot tipped slightly.\n- done: perked up and lush, a fresh bloom or new leaf fully open, a gentle glow.\n\nNo books, pencils, gifts, confetti or other held props.\n\n\nUse a flat pure-magenta background (#FF00FF), no shadows cast on the background.\nEvery drawing sits wholly inside its own cell. Leave an empty gutter at least 40 pixels wide between neighbouring cells; nothing crosses a gutter.",
+        "n": 1,
+        "quality": "medium",
+        "aspect_ratio": "3:2",
+        "provider": {
+          "only": [
+            "openai"
+          ],
+          "allow_fallbacks": false
+        }
+      }
+    },
+    "images": {
+      "idle.png": "951f156c98c9fbd18c4b8dc4fa79cb6aff448cc4c0e042fd37d6e10c6b1046d4",
+      "working.png": "7f4f9098193db06c030c186e73d149ed6b19b577dee3d1e73120a0aa5eeddb07",
+      "needs-input.png": "afbe010b4bfc37544d398d839c475660081a0e285019d3c54ee24569646f11a6",
+      "needs-approval.png": "f48aa9e786c5cd2bab6dc5405d4bcb843dc0cee82d590a443a32cf3c4babc71f",
+      "error.png": "ecf485bcfc987e05e709cc4f67240cfb67560d73af3750742e680ba2538ccf52",
+      "done.png": "48d6d1f70dbded64e1195cfb683fa6bb657326dc548b850deebd5ef8cf6fbb41"
+    }
+  },
+  "closeUps": {
+    "generatedAt": "2026-11-29T15:17:56.754Z",
+    "sheetSha256": "dbdd489dd2f65d9ad636b6abf7a2156a8549483b39c96eedac8746c58473ca15",
+    "request": {
+      "endpoint": "https://openrouter.ai/api/v1/images",
+      "body": {
+        "model": "openai/gpt-5.4-image-2",
+        "prompt": "Draw six close-up portraits of one character in 3 columns x 2 rows, in reading order (left to right, top to bottom), one per state.\nThe first reference image is this character's accepted six-state sheet in the same layout, one full figure per cell. Use it only to know the character and what each state looks like; each close-up shows the same state as the reference's cell in the same position. Do not copy or redraw the reference's full figures: every cell here is a new drawing, framed much closer than the reference.\n\nCharacter: a frothy boston fern bursting out of its pot\nStyle: the drawing style of the reference sheet, matched exactly\n\nCell 1, idle: at rest: calm and quiet, nothing is happening, low energy\nCell 2, working: busy and absorbed in a task: focused, active energy\nCell 3, needs-input: waiting on YOU: turned toward the viewer, expectant, plainly asking for your attention; unmistakably different from idle\nCell 4, needs-approval: asking your permission: offering something for you to accept or decline, hopeful and more insistent than needs-input\nCell 5, error: something has gone wrong: startled, alarmed, off-balance\nCell 6, done: finished and pleased: satisfied, a small celebration, the task complete\n\nA close-up is a portrait bust: only the head and shoulders, drawn about three times larger than in the reference so that the face fills most of the cell, with the rest of the body out of frame. For a subject with no head, move in on the part that makes it recognisable until that part alone fills most of the cell, with the rest out of frame.\nIt is the same character as in the reference: the same markings, palette and drawing style, with the finer detail a close view has room for.\nUse the same camera distance and crop in all six cells.\nEach of the six states must read clearly differently from the other five at a glance, even when shown small, about 144 pixels per cell. Do not invent body parts it would not naturally have.\n\nSpecialization:\nThis character is a real potted fern with no face. Draw no eyes, mouth or face in any cell. It is the same fern in all six cells.\n\nFrame every cell the same way: a close view of the crown of the plant, its fronds drawn large with their individual leaflets clearly visible, filling most of the cell. Only the rim of the pot and the soil show, along the bottom of the drawing; the body of the pot is out of frame.\n\nShow each state through the fronds, the soil and the light:\n- idle: fronds upright and still, relaxed, soft even light.\n- working: fronds tilted up toward a warm beam of light, a new frond unfurling, a few small glints.\n- needs-input: fronds leaning out toward the viewer, one frond reaching forward; at most one small droplet sign above.\n- needs-approval: a single curled fiddlehead held out toward the viewer, offered; at most one small heart sign.\n- error: fronds wilted, yellow-brown and drooping, the soil dry and cracked.\n- done: lush and perked up, a fresh fiddlehead fully risen, a gentle glow.\n\nNo books, pencils, gifts, confetti or other held props.\n\n\nUse a flat pure-magenta background (#FF00FF), no shadows cast on the background.\nEvery drawing sits wholly inside its own cell. Leave an empty gutter at least 40 pixels wide between neighbouring cells; nothing crosses a gutter.",
+        "n": 1,
+        "quality": "medium",
+        "aspect_ratio": "3:2",
+        "provider": {
+          "only": [
+            "openai"
+          ],
+          "allow_fallbacks": false
+        },
+        "input_references": [
+          {
+            "blob": "3796a7bfb563e2926f2d6eec5f3426693f5c6019ecaa33624f68549e24e4da0c"
+          }
+        ]
+      }
+    },
+    "images": {
+      "profile/idle.png": "3f0d734949968bf47e8ef8ce0c4c6f399ad864475c28fa21a765e2521da0900b",
+      "profile/working.png": "dd3442a3fd37c8c46dc90549d045b55125ebbce5d9dc7b91ffc0943e4376d37c",
+      "profile/needs-input.png": "1842f68e9b0a6ecda2582c28c8f8842bf0fd55daae1b7c3644a4927d274ef938",
+      "profile/needs-approval.png": "f40deb2c9921105a6461e89aacbe921da56e2ab8c4a5b0dff15baaab4a1b5389",
+      "profile/error.png": "2161f10f298bd3dab9ebdc0b613c2c2c8aed654004258c7d02b4e65bb06254dc",
+      "profile/done.png": "8bba2ae16410aee315df98253cd68cd21eb5a683931123a93380a52bbca907da"
+    }
+  }
+}

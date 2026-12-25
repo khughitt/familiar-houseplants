@@ -1,0 +1,144 @@
+spec-version: 2
+id: houseplants
+label: Houseplants
+rows: 4
+members:
+- id: fern
+  asset-root: sprites/fern
+  label: Fern
+  roles:
+  - default
+  persona: a frothy boston fern bursting out of its pot
+  anchor: floor
+  animation:
+    kind: static
+  poses:
+    idle: 'at rest: calm and quiet, nothing is happening, low energy. Upright and still, leaves
+      relaxed, soft even light.'
+    working: 'busy and absorbed in a task: focused, active energy. Leaves tilted up toward a warm
+      beam of light, a new leaf unfurling, a few small glints along the leaves.'
+    needs-input: 'waiting on YOU: turned toward the viewer, expectant, plainly asking for your
+      attention; unmistakably different from idle. The whole plant leaning toward the viewer,
+      one leaf held out toward the viewer; at most one small droplet sign above it.'
+    needs-approval: 'asking your permission: offering something for you to accept or decline,
+      hopeful and more insistent than needs-input. A single bud or flower held out toward the
+      viewer on one extended stem, offered; at most one small sign.'
+    error: 'something has gone wrong: startled, alarmed, off-balance. Wilted and drooping, a yellowed
+      leaf falling, dry cracked soil, the pot tipped slightly.'
+    done: 'finished and pleased: satisfied, a small celebration, the task complete. Perked up
+      and lush, a fresh bloom or new leaf fully open, a gentle glow.'
+- id: echeveria
+  asset-root: sprites/echeveria
+  label: Echeveria
+  roles: []
+  persona: a rosette echeveria succulent, dusty blue-green
+  anchor: floor
+  animation:
+    kind: static
+  poses:
+    idle: 'at rest: calm and quiet, nothing is happening, low energy. Upright and still, leaves
+      relaxed, soft even light.'
+    working: 'busy and absorbed in a task: focused, active energy. Leaves tilted up toward a warm
+      beam of light, a new leaf unfurling, a few small glints along the leaves.'
+    needs-input: 'waiting on YOU: turned toward the viewer, expectant, plainly asking for your
+      attention; unmistakably different from idle. The whole plant leaning toward the viewer,
+      one leaf held out toward the viewer; at most one small droplet sign above it.'
+    needs-approval: 'asking your permission: offering something for you to accept or decline,
+      hopeful and more insistent than needs-input. A single bud or flower held out toward the
+      viewer on one extended stem, offered; at most one small sign.'
+    error: 'something has gone wrong: startled, alarmed, off-balance. Wilted and drooping, a yellowed
+      leaf falling, dry cracked soil, the pot tipped slightly.'
+    done: 'finished and pleased: satisfied, a small celebration, the task complete. Perked up
+      and lush, a fresh bloom or new leaf fully open, a gentle glow.'
+- id: basil
+  asset-root: sprites/basil
+  label: Basil
+  roles: []
+  persona: a pot of kitchen-window basil
+  anchor: floor
+  animation:
+    kind: static
+  poses:
+    idle: 'at rest: calm and quiet, nothing is happening, low energy. Upright and still, leaves
+      relaxed, soft even light.'
+    working: 'busy and absorbed in a task: focused, active energy. Leaves tilted up toward a warm
+      beam of light, a new leaf unfurling, a few small glints along the leaves.'
+    needs-input: 'waiting on YOU: turned toward the viewer, expectant, plainly asking for your
+      attention; unmistakably different from idle. The whole plant leaning toward the viewer,
+      one leaf held out toward the viewer; at most one small droplet sign above it.'
+    needs-approval: 'asking your permission: offering something for you to accept or decline,
+      hopeful and more insistent than needs-input. A single bud or flower held out toward the
+      viewer on one extended stem, offered; at most one small sign.'
+    error: 'something has gone wrong: startled, alarmed, off-balance. Wilted and drooping, a yellowed
+      leaf falling, dry cracked soil, the pot tipped slightly.'
+    done: 'finished and pleased: satisfied, a small celebration, the task complete. Perked up
+      and lush, a fresh bloom or new leaf fully open, a gentle glow.'
+- id: hoya
+  asset-root: sprites/hoya
+  label: Hoya
+  roles: []
+  persona: a hoya with star-shaped pink waxy flower clusters
+  anchor: floor
+  animation:
+    kind: static
+  poses:
+    idle: 'at rest: calm and quiet, nothing is happening, low energy. Upright and still, leaves
+      relaxed, soft even light.'
+    working: 'busy and absorbed in a task: focused, active energy. Leaves tilted up toward a warm
+      beam of light, a new leaf unfurling, a few small glints along the leaves.'
+    needs-input: 'waiting on YOU: turned toward the viewer, expectant, plainly asking for your
+      attention; unmistakably different from idle. The whole plant leaning toward the viewer,
+      one leaf held out toward the viewer; at most one small droplet sign above it.'
+    needs-approval: 'asking your permission: offering something for you to accept or decline,
+      hopeful and more insistent than needs-input. A single bud or flower held out toward the
+      viewer on one extended stem, offered; at most one small sign.'
+    error: 'something has gone wrong: startled, alarmed, off-balance. Wilted and drooping, a yellowed
+      leaf falling, dry cracked soil, the pot tipped slightly.'
+    done: 'finished and pleased: satisfied, a small celebration, the task complete. Perked up
+      and lush, a fresh bloom or new leaf fully open, a gentle glow.'
+- id: pothos
+  asset-root: sprites/pothos
+  label: Pothos
+  roles: []
+  persona: a trailing golden pothos spilling over the rim of a small terracotta pot
+  anchor: floor
+  animation:
+    kind: static
+  poses:
+    idle: 'at rest: calm and quiet, nothing is happening, low energy. Upright and still, leaves
+      relaxed, soft even light.'
+    working: 'busy and absorbed in a task: focused, active energy. Leaves tilted up toward a warm
+      beam of light, a new leaf unfurling, a few small glints along the leaves.'
+    needs-input: 'waiting on YOU: turned toward the viewer, expectant, plainly asking for your
+      attention; unmistakably different from idle. The whole plant leaning toward the viewer,
+      one leaf held out toward the viewer; at most one small droplet sign above it.'
+    needs-approval: 'asking your permission: offering something for you to accept or decline,
+      hopeful and more insistent than needs-input. A single bud or flower held out toward the
+      viewer on one extended stem, offered; at most one small sign.'
+    error: 'something has gone wrong: startled, alarmed, off-balance. Wilted and drooping, a yellowed
+      leaf falling, dry cracked soil, the pot tipped slightly.'
+    done: 'finished and pleased: satisfied, a small celebration, the task complete. Perked up
+      and lush, a fresh bloom or new leaf fully open, a gentle glow.'
+- id: dieffenbachia
+  asset-root: sprites/dieffenbachia
+  label: Dieffenbachia
+  roles: []
+  persona: a dieffenbachia with cream-splashed broad leaves
+  anchor: floor
+  animation:
+    kind: static
+  poses:
+    idle: 'at rest: calm and quiet, nothing is happening, low energy. Upright and still, leaves
+      relaxed, soft even light.'
+    working: 'busy and absorbed in a task: focused, active energy. Leaves tilted up toward a warm
+      beam of light, a new leaf unfurling, a few small glints along the leaves.'
+    needs-input: 'waiting on YOU: turned toward the viewer, expectant, plainly asking for your
+      attention; unmistakably different from idle. The whole plant leaning toward the viewer,
+      one leaf held out toward the viewer; at most one small droplet sign above it.'
+    needs-approval: 'asking your permission: offering something for you to accept or decline,
+      hopeful and more insistent than needs-input. A single bud or flower held out toward the
+      viewer on one extended stem, offered; at most one small sign.'
+    error: 'something has gone wrong: startled, alarmed, off-balance. Wilted and drooping, a yellowed
+      leaf falling, dry cracked soil, the pot tipped slightly.'
+    done: 'finished and pleased: satisfied, a small celebration, the task complete. Perked up
+      and lush, a fresh bloom or new leaf fully open, a gentle glow.'

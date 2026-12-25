@@ -1,0 +1,11 @@
+The images under sprites/ and docs/preview.png are licensed under the
+Creative Commons Attribution 4.0 International license (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Attribution: Keith Hughitt.
+
+These images are AI-generated. They were made at Keith Hughitt's direction
+and are his responsibility. They were generated with the
+openai/gpt-5.4-image-2 model via OpenRouter; the request, prompt and digest
+behind each image are recorded in sprites/<member>/provenance.json. The
+rights basis for this grant is documented in docs/asset-rights.md.
